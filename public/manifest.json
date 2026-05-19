@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "WA Auto-Clicker Engine",
+  "version": "1.0.0",
+  "permissions": ["tabs", "activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
